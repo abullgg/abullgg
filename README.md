@@ -1,7 +1,9 @@
-## Hi there 👋
+### Hi, I'm Abul.
 
-Final-year Computer Science and Engineering student at KPRIET, Coimbatore.
+I'm a final-year Computer Science and Engineering student at KPRIET, Coimbatore.
 
-I work primarily with Java and Python, and occasionally venture into other things that interest me.
+I like building things and understanding how they work. Most of my work revolves around Java and Python, though I occasionally explore other technologies that catch my interest.
 
-Portfolio · LinkedIn
+Currently spending some time on development and building what interests me.
+
+[Portfolio](https://abullgg.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/abul-hassangg/)
